@@ -1,0 +1,21 @@
+# directories
+.vscode
+__pycache__
+.venv*
+data
+settings
+.github
+node_modules
+
+# files
+.env
+structure.txt
+db_schema
+
+# test files that maybe created
+*_test.py
+tempCodeRunnerFile.py
+*.log
+*.ps1
+*.html
+*.csv
